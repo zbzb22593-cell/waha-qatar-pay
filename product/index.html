@@ -10,9 +10,16 @@
 <meta name="theme-color" content="#004d7a">
 <meta property="og:type" content="product">
 <meta property="og:site_name" content="واحة قطر">
-<meta property="og:locale" content="ar_OM">
+<meta property="og:locale" content="ar_QA">
 <meta property="og:title" content="تفاصيل المنتج | واحة قطر">
 <meta property="og:description" content="توصيل مجاني خلال 40 دقيقة في عمان - واحة قطر">
+<meta property="og:url" content="/product/">
+<meta property="og:image" content="/assets/images/qatar-oasis-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="twitter:image" content="/assets/images/qatar-oasis-share.jpg">
+<link rel="canonical" href="/product/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
@@ -117,7 +124,7 @@ h1 { font-size: 24px; color: #111; line-height: 1.5; font-weight: 800; }
   <header class="Header_header__HSEQ9">
     <div class="Header_nav__DVSK7">
       <div class="Header_logoWithCatalog__v4fgc">
-        <a class="Logo_logo__oq6_b" href="/"><img alt="أرياف" src="/assets/images/areaf-logo.webp" class="Logo_fullLogo__l2rPp"></a>
+        <a class="Logo_logo__oq6_b" href="/"><img alt="واحة قطر" src="/assets/images/qatar-oasis-logo.png" class="Logo_fullLogo__l2rPp"></a>
         <button class="Header_homeBtn__Z1xQp" onclick="window.location.href='/#products'">المنتجات</button>
       </div>
       <div class="Header_sideWrapper__3FSV4">
@@ -328,7 +335,7 @@ function renderProduct(product, products) {
     document.getElementById('p-price').textContent = product.price;
     document.getElementById('p-price').setAttribute('content', product.price);
     const img = document.getElementById('p-img');
-    img.src = product.img || '/assets/images/areaf-logo.webp';
+    img.src = product.img || '/assets/images/qatar-oasis-logo.png';
     img.alt = name + ' - أرياف عمان';
     document.getElementById('p-heading').textContent = name + ' — توصيل طازج في عمان من أرياف';
     document.getElementById('p-longdesc').textContent =

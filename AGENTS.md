@@ -61,12 +61,17 @@ Firestore، RTDB). أي سطر أحمر يحدّد العطل. الكونسول 
 | `FIREBASE_PANEL_EMAIL` | إلزامي — بريد حساب اللوحة |
 | `FIREBASE_PANEL_PASSWORD` | إلزامي — كلمة سر حساب اللوحة |
 | `SITE_CACHE_CONTROL` | اختياري — قيمة الكاش لصفحات HTML (نفس القيمة المكتوبة في `netlify.toml`) |
+| `SITE_URL` | اختياري — دومين النشر لروابط الميتا؛ يُقرأ تلقائياً من `URL` / `DEPLOY_PRIME_URL` (Netlify) أو `RENDER_EXTERNAL_URL` (Render) |
 
 إعدادات اتصال Firebase لم تعد مكتوبة في المستودع: `build_firebase_config.py` يولّد
 `firebase-config.js` من متغيّرات `FIREBASE_*` وقت البناء، والملف مستثنى من Git.
 محلياً يقرأ السكربت `.env` (مستثنى أيضاً — انسخ `.env.example`)، وعلى Netlify تُضاف
 القيم في Site settings → Environment variables. بدون المتغيّرات الإلزامية يفشل البناء
 (`exit 1`) بدل نشر موقع بلا اتصال. البريد وكلمة السر لا يُكتبان في المستودع أبداً.
+
+روابط الميتا (`og:image`, `twitter:image`, `og:url`, `canonical`) لا تحمل اسم دومين ثابتاً.
+`build_site_meta.py` يضبطها على دومين النشر الحالي وقت البناء، فيكفي شراء نطاق جديد وربطه
+بالاستضافة دون تعديل أي ملف. بدون أي متغيّر تبقى الروابط نسبية.
 
 ## قناة أوامر لوحة التحكم (التوجيه/الموافقة/الرفض)
 
